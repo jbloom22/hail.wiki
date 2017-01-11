@@ -69,6 +69,7 @@ When compute_covariance is true, we may impose harder limits (TBD) on the width 
 * `active_variants` : Array of Variant Objects. Active variants sorted by pos, ref, alt.
 * `betas`           : Array of Float. Betas indexed by active_variants. *Present if compute_linreg is true.*
 * `stderrs`         : Array of Float. Standard errors indexed by active_variants. *Present if compute_linreg is true.*
+* `zstats`          : Array of Float. Test statistics indexed by active_variants. *Present if compute_linreg is true.*
 * `pvals`           : Array of Float. p-values indexed by active_variants. *Present if compute_linreg is true.*
 * `ld_r`            : Array of Float. r-values with variant_ld indexed by active_variants. *Present if compute_ld_r is true.*
 * `ld_d`            : Array of Float. D' values with variant_ld indexed by active_variants. *Present if compute_ld_d is true.*
